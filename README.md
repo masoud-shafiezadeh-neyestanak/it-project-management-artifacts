@@ -210,7 +210,7 @@ The following tools support project planning, coordination, documentation, and i
 - Material project decisions, approvals, and changes must be recorded in the designated project records.
 - Public examples must be sanitized and must not disclose the company's CR number, account identifiers, credentials, or other sensitive details.
 
----
+--- 
 
 ## Project Management Approach & Learning Resources
 
